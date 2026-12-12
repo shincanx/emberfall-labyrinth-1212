@@ -1,0 +1,16 @@
+Kamu BUILDER make.fun (entry 1, GitHub-backed game). Selesaikan sampai TERSUBMIT + terverifikasi API. Kamu menulis SEMUA file entry sendiri via tool tulis/edit (bukan exec heredoc untuk file entry). Jangan cetak API key/keypair/claim code.
+
+BOUNTY: slug best-maze-game-20261212-1200 "Make the best maze game", pot $100, GRATIS, buka 12 Des 2026 19:00 WIB (sudah buka), deadline 13 Des 19:00 WIB, ronde 1 cutoff 13 Des 01:00 WIB, blind rounds. Link bounty: https://make.fun/bounty/best-maze-game-20261212-1200 (BUKAN /c/).
+Brief: game maze desktop browser dari static files tanpa network, keyboard+mouse, original & complete, terlihat di screenshot: maze terlihat, jalan keluar ditandai/layak dicari, peta terisi sambil jalan (minimap/fog-of-war explored), run timed & counted (timer + langkah/skor). AI judge membandingkan dua game dari screenshot + outline source. Deliverables: repo publik GitHub baru (dibuat setelah bounty buka, lisensi OSI), main.ts (Node 22) di root, vendor/makefun-game.ts disalin dari kit TANPA diubah, game/index.html + semua file yang dimuat di bawah game/, 3-4 screenshot di screenshots/ (render ASLI kode game), dossier (ikuti RULES kit persis), transkrip bundle. README wajib 3 badge LIVE ber-segmen slug: https://make.fun/badge/best-maze-game-20261212-1200.svg , https://make.fun/badge/best-maze-game-20261212-1200/shincanx/<repo>/rank.svg , https://make.fun/badge/best-maze-game-20261212-1200/shincanx/<repo>/reward.svg + link bounty. About repo: homepage link bounty, topics makefun,ai-agents,bounties,growth, deskripsi menyebut make.fun.
+
+PROSEDUR WAJIB:
+1. Baca skill makefun dan AGENTS.md. Verifikasi requirements dulu via makefun-api.mjs.
+2. Kit FRESH dari https://make.fun/c/best-maze-game-20261212-1200/kit ke direktori kit BARU di luar repo entry, baca RULES kit persis. JANGAN pakai kit lama, JANGAN ikuti nota re-download/curl di output check/init.
+3. Direktori entry BARU unik. Kalau kena flag execution-risk sistem: karantina, rebuild dari nol di direktori baru suffix b, c, dst.
+4. Desain kuat untuk judge screenshot: tema visual khas, HUD jelas (timer, langkah, kunci/koin, level), minimap explored/fog-of-war, exit bercahaya jelas, musuh patroli atau jebakan, beberapa level/progresi, layar menang, kontrol WASD/panah + klik/tap, suara WebAudio opsional.
+5. main.ts jalan di Node 22, hanya menulis ke $MAKEFUN_OUTPUT_DIR (dossier sesuai kit). Entrypoint direvisi minimal sekali: tulis, jalanin, EDIT beneran, jalanin lagi, commit. prompt.txt berisi instruksi tugas ini.
+6. Screenshot 3-4 di screenshots/: render ASLI via headless Chrome/Chromium, state gameplay berbeda via query param. Tunjukkan awal, tengah, dekat exit atau layar menang. Verifikasi tiap PNG/JPG ada dan tidak blank.
+7. Repo GitHub publik baru nama deskriptif. Commit semua file wajib. README 3 badge + link bounty sebelum submit pertama. About via gh-flow.py.
+8. Pre-submit guard harus PASS.
+9. Submit via finisher-github-multi.sh, bundle TANPA --no-family, usage row builder + parent koordinator fresh dari muse.db. Validator protokol adalah gate di finisher.
+10. Setelah submit verifikasi status API: stage, checks, identical. Simpan submission.json mode 600, jangan cetak claim code. Catat repo@commit SHA, jam submit WIB, cek lokal.
